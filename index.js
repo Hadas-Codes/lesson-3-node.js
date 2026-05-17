@@ -36,3 +36,10 @@ async function saveThirdEmployee() {
     }
 }
 saveThirdEmployee();
+
+setTimeout(() => {
+    console.log('\n--- בדיקת סעיף 6: מציגים את הקבצים בתיקייה ---');
+    const files = fs.readdirSync('./employees-data');    
+    console.log('הקבצים שנמצאו בתיקייה הם:', files);
+    console.log(`כמות הקבצים בתיקייה: ${files.length}`);
+    },2000);
